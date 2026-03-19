@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "mcp__codex__codex",
+      "Bash(__NEW_LINE_e955712456050170__ cat)"
+    ]
+  }
+}
